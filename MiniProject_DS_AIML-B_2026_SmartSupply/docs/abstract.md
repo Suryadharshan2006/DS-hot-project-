@@ -1,0 +1,7 @@
+# Abstract
+
+**Project Title:** SmartSupply: Supply Chain Demand Forecasting Using Data Analytics
+
+Supply chain management is a critical component of modern global commerce, relying heavily on efficient logistics and accurate inventory control. A major challenge faced by businesses today is predicting future product demand to prevent stockouts and minimize overstocking. This project, "SmartSupply," leverages Data Science and Machine Learning techniques to forecast product demand and optimize supply chain operations. By analyzing historical supply chain data—including inventory levels, shipping times, regional demand, and transportation costs—we aim to uncover hidden patterns and seasonal trends.
+
+The methodology involves a comprehensive data processing pipeline: data cleaning, missing value imputation, feature engineering, and exploratory data analysis (EDA). To achieve accurate demand forecasting, we implement and compare multiple predictive models, including Linear Regression, Random Forest Regressor, and XGBoost. The models are evaluated using standard metrics such as Mean Absolute Error (MAE), Root Mean Squared Error (RMSE), and R² Score. The final solution provides actionable insights through interactive visualizations, allowing stakeholders to make informed, data-driven decisions that align with the Sustainable Development Goal (SDG) 12: Responsible Consumption and Production, by reducing waste and optimizing resource allocation.
